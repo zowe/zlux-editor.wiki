@@ -17,4 +17,3 @@ Below are the hotkeys within the editor that can be used to navigate or do actio
 |ALT + R + Shift   	|Refresh active tab|
 |ALT + PgUp (or <)   	|Switch to left tab|
 |ALT + PgDn (or >)   	|Switch to right tab|
-|ALT + R + Shift   	|Refresh active tab|
